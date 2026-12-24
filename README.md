@@ -97,7 +97,11 @@ The files in `results/ibm` come from the simulated test and not from a processor
 
 ## Citation
 
-`CITATION.cff` holds the reference to this repository. Users of the recorded shots please also cite Martina et al., Quantum Machine Intelligence 4, 8 (2022), https://doi.org/10.1007/s42484-022-00066-0.
+Version 1.0.0 is archived on Zenodo, and `CITATION.cff` holds the same reference in machine-readable form.
+
+A. K. Thakur and R. Mehta, Evaluation of shot requirements for quantum classifiers with classical surrogates: code and results, Zenodo, version 1.0.0, 2026, https://doi.org/10.5281/zenodo.25601013
+
+Users of the recorded shots please also cite Martina et al., Quantum Machine Intelligence 4, 8 (2022), https://doi.org/10.1007/s42484-022-00066-0.
 
 ## Licence
 

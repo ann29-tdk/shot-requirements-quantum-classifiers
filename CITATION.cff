@@ -4,6 +4,7 @@ title: "Evaluation of shot requirements for quantum classifiers with classical s
 abstract: "Code, printed outputs, result tables and figures of the paper Evaluation of shot requirements for quantum classifiers with classical surrogates. The repository contains the circuit simulator, the training and analysis scripts, the scripts for noise models, recorded shots and runs on IBM processors, the trained parameters and every number behind the tables and figures."
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.25601013
 date-released: 2026-12-24
 license: MIT
 repository-code: https://github.com/ann29-tdk/shot-requirements-quantum-classifiers
