@@ -1,0 +1,28 @@
+2100 pairs of a circuit and a surrogate
+predicted over exact shots: smallest 0.950, largest 1.012, mean 0.996
+
+mean shots per input
+             exact  predicted
+surrogate                    
+exact        71.27      71.41
+flat3        97.14      97.17
+flipped    1024.00    1024.00
+order1       97.39      97.24
+order2       76.27      76.36
+order3       71.73      71.86
+sharp3      233.45     226.51
+shots64      87.21      87.23
+twin        133.46     132.06
+
+smallest and largest ratio
+             min    max
+surrogate              
+exact      1.001  1.012
+flat3      0.999  1.002
+flipped    1.000  1.000
+order1     0.967  1.005
+order2     0.994  1.011
+order3     0.995  1.012
+sharp3     0.962  0.988
+shots64    0.978  1.011
+twin       0.950  1.005

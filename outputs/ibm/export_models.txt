@@ -1,0 +1,2 @@
+pneumonia 52 gates 36 trained angles 100 inputs
+fashion06 52 gates 36 trained angles 100 inputs

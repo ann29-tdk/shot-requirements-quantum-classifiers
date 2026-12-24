@@ -1,0 +1,5 @@
+Name,Qubits,Uploads,Layers per block,Trained angles,Surrogate terms,Two-qubit gates after compilation
+Q4L1,4,1,3,36,81,32
+Q4L3,4,3,1,36,2401,36
+Q6L2,6,2,2,72,15625,78
+Q8L1,8,1,3,72,6561,81

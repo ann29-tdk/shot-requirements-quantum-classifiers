@@ -1,0 +1,38 @@
+means over 15 circuits per task, open, wrong and worst in percent
+task           fashion  kmnist   mnist
+accuracy         69.14   72.40   87.27
+floor           242.45  186.21  131.24
+agree            98.03   97.70   98.82
+fixed_wrong       1.89    1.51    1.02
+none            271.83  210.98  150.36
+none_open        15.65   11.94    7.90
+none_wrong        0.02    0.02    0.01
+none_worst        0.67    0.63    0.55
+exact1          237.21  184.06  130.43
+exact1_open      13.04   10.11    6.70
+exact1_wrong      0.03    0.02    0.01
+exact1_worst      0.61    0.54    0.62
+exact8          240.03  186.27  132.10
+exact8_open      13.24   10.24    6.79
+exact8_wrong      0.03    0.02    0.01
+exact8_worst      0.65    0.59    0.56
+order28         243.57  190.19  134.05
+order28_open     13.68   10.71    6.99
+order28_wrong     0.02    0.02    0.01
+order28_worst     0.59    0.62    0.55
+sharp38         284.87  221.41  158.40
+sharp38_open     16.48   12.51    8.26
+sharp38_wrong     0.02    0.02    0.01
+sharp38_worst     0.61    0.62    0.61
+shots saved by the hedged exact surrogate 11.8%
+largest share of wrong answers for one input: 0.0110 in 1,000 runs, 0.0073 in 40,000 new runs
+
+shots against the number of classes for an input with two leading classes
+ classes   floor    none  hedged   exact  rate  open  saved
+       2 142.579 200.787 153.687 149.713 0.032   0.0 23.458
+       3 178.224 259.772 193.338 187.745 0.025   0.0 25.574
+       4 178.224 254.101 192.240 186.805 0.025   0.0 24.345
+       6 178.224 251.951 190.650 185.492 0.025   0.0 24.331
+       8 178.224 252.795 190.880 185.596 0.025   0.0 24.492
+      12 178.224 252.403 191.215 186.200 0.025   0.0 24.242
+      16 178.224 252.285 191.096 185.821 0.025   0.0 24.254

@@ -1,0 +1,23 @@
+allowance of 36.0 labels, reached after 3600 inputs, one disagreement costs 23.4 labels
+
+means against the move of the trained angles in radians
+                shots  answered     wrong  exceeded  disagreements  probes  changed  changed_confident  all_shots
+move audit                                                                                                       
+0.0  once      42.115    94.642     0.000     0.000          0.000   0.000    0.000              0.000     69.071
+     running   51.619    92.571     0.000     0.000          0.064   1.938    0.000              0.000     69.071
+0.1  once      40.214    94.629    30.436     1.394          0.000   0.000    1.657              0.111     75.580
+     running   56.818    90.533     0.998     0.000          1.456   2.081    1.657              0.111     75.580
+0.2  once      37.928    94.648   188.718    32.969          0.000   0.000    3.840              1.422    104.483
+     running   79.163    80.752     7.264     0.000          3.914   2.813    3.840              1.422    104.483
+0.4  once      38.207    94.640  1945.823    90.238          0.000   0.000   21.957             18.740    298.011
+     running  281.532    52.047    25.873     0.000          7.129   1.833   21.957             18.740    298.011
+
+largest share of streams of one circuit that exceed the allowance in percent
+audit   once  running
+move                 
+0.0      0.0      0.0
+0.1     88.0      0.0
+0.2    100.0      0.0
+0.4    100.0      0.0
+
+largest probability of a wrong answer with drift within a run 0.9475%

@@ -1,0 +1,9 @@
+test accuracy, means over ten seeds
+               lr     mlp
+task                     
+breast     0.7885  0.8128
+fashion06  0.8206  0.8405
+kmnist56   0.9045  0.9596
+mnist49    0.9458  0.9812
+pneumonia  0.8221  0.8231
+wdbc       0.9690  0.9608

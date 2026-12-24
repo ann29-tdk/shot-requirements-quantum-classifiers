@@ -1,0 +1,57 @@
+means over the circuits, open and wrong in percent, ratio is shots over the floor
+circuit          Q4L3    Q8L1
+accuracy       87.952  88.268
+floor          82.642  76.565
+spread          1.167   1.307
+none           94.539  91.436
+none_open       4.606   4.358
+none_wrong      0.140   0.128
+none_ratio      1.625   1.673
+learned        97.079  92.144
+learned_open    4.564   4.133
+learned_wrong   0.121   0.134
+learned_ratio   1.925   1.978
+stakes         83.034  79.845
+stakes_open     4.153   3.930
+stakes_wrong    0.129   0.142
+stakes_ratio    1.148   1.159
+design         82.235  76.460
+design_open     4.113   3.724
+design_wrong    0.137   0.133
+design_ratio    1.138   1.136
+sharp3         96.393  90.376
+sharp3_open     4.866   4.401
+sharp3_wrong    0.135   0.213
+sharp3_ratio    1.341   1.308
+
+means over all 60 circuits
+accuracy         88.110
+floor            79.604
+spread            1.237
+none             92.988
+none_open         4.482
+none_wrong        0.134
+none_ratio        1.649
+learned          94.611
+learned_open      4.349
+learned_wrong     0.127
+learned_ratio     1.952
+stakes           81.439
+stakes_open       4.042
+stakes_wrong      0.136
+stakes_ratio      1.154
+design           79.347
+design_open       3.919
+design_wrong      0.135
+design_ratio      1.137
+sharp3           93.384
+sharp3_open       4.633
+sharp3_wrong      0.174
+sharp3_ratio      1.325
+
+largest probability of a wrong answer in percent
+none_wrong       0.36
+learned_wrong    0.36
+stakes_wrong     0.37
+design_wrong     0.42
+sharp3_wrong     0.74

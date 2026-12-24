@@ -1,0 +1,9 @@
+processor,task,rule,shots,no_answer,wrong,inputs,eta
+fake_fez,pneumonia,no surrogate,65.8,2,0,100,0.8917
+fake_fez,pneumonia,ideal surrogate,56.9,2,0,100,0.8917
+fake_fez,pneumonia,"ideal surrogate, hedged",56.7,2,0,100,0.8917
+fake_fez,pneumonia,"learned factor, hedged",56.8,2,0,100,0.8917
+fake_fez,fashion06,no surrogate,181.7,13,0,100,0.8965
+fake_fez,fashion06,ideal surrogate,179.0,13,0,100,0.8965
+fake_fez,fashion06,"ideal surrogate, hedged",178.3,13,0,100,0.8965
+fake_fez,fashion06,"learned factor, hedged",181.2,13,0,100,0.8965

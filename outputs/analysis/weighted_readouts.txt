@@ -1,0 +1,7 @@
+360 models
+         accuracy  log_loss  sum_abs_weights  information  no_surrogate    hedged
+readout                                                                          
+free      88.8613    0.2947          14.4213       0.1676      179.7565  156.0860
+one       88.0907    0.2963           1.0000       0.3993       82.6860   71.3679
+unit      88.0940    0.2967           1.7773       0.4010       86.2460   75.0577
+worst inputs, share of wrong answers in 400 and in 40,000 runs: 0.0150 0.0037

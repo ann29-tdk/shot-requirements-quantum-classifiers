@@ -1,0 +1,2 @@
+fake_fez two-qubit gates: [27, 27]
+2 circuits [100, 100] inputs 4096 shots per input

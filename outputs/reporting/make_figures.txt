@@ -1,0 +1,9 @@
+fig1_scheme
+fig2_one_input
+fig3_wrong_surrogate
+fig4_tasks
+fig5_population
+fig6_devices
+fig7_recorded
+fig8_readouts
+fig9_extensions

@@ -1,0 +1,5 @@
+Task,Accuracy (%),Same label (%),"Shots, no surrogate","Shots, exact surrogate","Shots, two-angle products","Shots, overconfident surrogate",No answer (%)
+MNIST,87.3,98.8,150,132,134,158,6.8
+Fashion-MNIST,69.1,98.0,272,240,244,285,13.2
+KMNIST,72.4,97.7,211,186,190,221,10.2
+All,76.3,98.2,211,186,189,222,10.1

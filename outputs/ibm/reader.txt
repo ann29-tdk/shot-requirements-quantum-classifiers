@@ -1,0 +1,12 @@
+walkerSlow_belem 2000 jobs 9 circuits 1000 shots 2021-02-23T12:22:40 2021-03-03T14:08:30
+walkerSlow_bogota 1538 jobs 9 circuits 1000 shots 2021-02-23T00:12:59 2021-03-11T14:47:25
+walkerSlow_quito 2000 jobs 9 circuits 1000 shots 2021-02-22T23:28:20 2021-03-08T19:35:10
+walkerSlow_rome 1223 jobs 9 circuits 1000 shots 2021-02-22T23:45:03 2021-03-07T17:27:54
+walker_athens 250 jobs 9 circuits 8000 shots 2021-02-09T11:22:17 2021-02-09T13:43:51
+walker_bogota 250 jobs 9 circuits 8000 shots 2021-02-14T15:16:24 2021-02-14T17:40:02
+walker_casablanca-bis 250 jobs 9 circuits 8000 shots 2021-02-11T10:30:37 2021-02-11T14:05:03
+walker_casablanca 250 jobs 9 circuits 8000 shots 2021-02-09T11:04:57 2021-02-10T15:00:33
+walker_lima 250 jobs 9 circuits 8000 shots 2021-02-17T12:41:40 2021-02-21T10:58:33
+walker_quito 250 jobs 9 circuits 8000 shots 2021-02-20T18:17:16 2021-02-21T00:47:42
+walker_santiago 250 jobs 9 circuits 8000 shots 2021-02-08T22:15:53 2021-02-09T00:47:48
+walker_yorktown 250 jobs 9 circuits 8000 shots 2021-02-09T23:20:43 2021-02-11T09:50:32

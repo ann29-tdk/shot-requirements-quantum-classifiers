@@ -1,0 +1,23 @@
+means against the strength of the coherent errors, wrong, changed and excess in percent
+strength        0        1        2        4
+eta         0.682    0.680    0.676    0.656
+residual    0.010    0.020    0.033    0.063
+changed     0.140    0.307    0.565    1.097
+none      149.221  149.719  151.220  157.846
+oracle    131.312  131.721  132.992  138.464
+learned   131.532  132.152  133.973  141.034
+wrong       0.740    0.718    0.712    0.716
+open        5.606    5.652    5.777    6.128
+short       3.558    3.549    3.552    3.558
+eta_end     0.681    0.678    0.671    0.640
+excess      0.130    0.394    0.862    2.266
+
+largest excess over the surrogate that knows the device in percent
+strength
+0     1.01
+1     4.66
+2     6.29
+4    11.03
+
+largest shortfall of the capital 3.912 nats, bound 3.912 nats
+largest probability of a wrong answer 0.8633%

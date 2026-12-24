@@ -1,0 +1,27 @@
+240 trained models, test means over 10 seeds
+                           accuracy  log_loss  validation_loss
+circuit readout task                                          
+Q4L3    free    breast       0.7846    0.5424           0.4239
+                fashion06    0.8264    0.3672           0.3245
+                kmnist56     0.9432    0.1485           0.0534
+                mnist49      0.9679    0.0861           0.0873
+                pneumonia    0.8301    0.5354           0.1345
+                wdbc         0.9596    0.1482           0.0626
+        unit    breast       0.7840    0.4813           0.4341
+                fashion06    0.8238    0.3724           0.3396
+                kmnist56     0.9143    0.2042           0.1074
+                mnist49      0.9563    0.1410           0.1434
+                pneumonia    0.8258    0.4820           0.1491
+                wdbc         0.9690    0.1083           0.0945
+Q8L1    free    breast       0.8019    0.4839           0.4025
+                fashion06    0.8331    0.3550           0.3121
+                kmnist56     0.9556    0.1225           0.0448
+                mnist49      0.9747    0.0663           0.0721
+                pneumonia    0.8276    0.5316           0.1248
+                wdbc         0.9585    0.1498           0.0551
+        unit    breast       0.7968    0.4713           0.4058
+                fashion06    0.8245    0.3724           0.3413
+                kmnist56     0.9275    0.1880           0.0983
+                mnist49      0.9543    0.1407           0.1423
+                pneumonia    0.8236    0.4839           0.1483
+                wdbc         0.9713    0.1145           0.0900

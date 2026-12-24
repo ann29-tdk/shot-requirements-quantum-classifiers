@@ -1,0 +1,9 @@
+18 trained models, test means over 3 seeds
+                           accuracy  log_loss  validation_loss
+circuit readout task                                          
+Q10L1   one     kmnist56     0.9225    0.2031           0.1017
+                mnist49      0.9531    0.1457           0.1495
+                pneumonia    0.8157    0.4562           0.1508
+Q12L1   one     kmnist56     0.9178    0.1987           0.1000
+                mnist49      0.9550    0.1432           0.1448
+                pneumonia    0.8216    0.4746           0.1495

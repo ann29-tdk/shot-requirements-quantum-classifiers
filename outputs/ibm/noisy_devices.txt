@@ -1,0 +1,20 @@
+270 classifiers on noise models, mean shots per input
+                    two_qubit_gates  shrinkage  no_surrogate  knows_device    ideal  ideal_hedged
+processor  circuit                                                                               
+fez        Q4L1                32.0      0.837        93.312        83.630   86.601        84.862
+           Q4L3                36.0      0.828        97.482        87.595   90.751        88.937
+           Q8L1                81.0      0.531       164.156       145.730  607.358       168.931
+sherbrooke Q4L1                32.0      0.725       110.324        98.545  153.190       103.513
+           Q4L3                36.0      0.728       112.703       100.992  144.797       105.727
+           Q8L1                81.0      0.252       419.759       356.734  965.104       478.368
+torino     Q4L1                32.0      0.846        92.099        82.570   84.832        83.619
+           Q4L3                36.0      0.833        96.810        86.998   89.745        88.239
+           Q8L1                81.0      0.552       156.347       139.018  551.332       159.030
+
+means over all
+two_qubit_gates     49.667
+shrinkage            0.681
+no_surrogate       149.221
+knows_device       131.312
+ideal              308.190
+ideal_hedged       151.247

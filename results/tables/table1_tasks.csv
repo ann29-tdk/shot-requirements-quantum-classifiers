@@ -1,0 +1,7 @@
+Task,Training inputs,Validation inputs,Test inputs,Accuracy of the circuits (%),Accuracy of logistic regression (%),Accuracy of the perceptron (%),Median margin,Margin below 0.05 (%)
+MNIST 4/9,10612,1179,1991,95.6,94.6,98.1,0.46,1.7
+Fashion-MNIST,10800,1200,2000,82.5,82.1,84.0,0.37,6.8
+KMNIST,10800,1200,2000,92.2,90.5,96.0,0.46,2.8
+BreastMNIST,546,78,156,79.3,78.8,81.3,0.30,6.3
+PneumoniaMNIST,4708,524,624,82.6,82.2,82.3,0.48,2.9
+WDBC,358,40,171,96.9,96.9,96.1,0.48,1.3

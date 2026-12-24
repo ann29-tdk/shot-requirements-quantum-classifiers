@@ -1,0 +1,28 @@
+mean shots per input over 240 circuits
+           Hoeffding  group_sequential  no_surrogate  hedged   exact
+task                                                                
+breast        197.79            147.27        139.50  124.77  123.83
+fashion06     188.61            143.50        136.78  122.96  122.01
+kmnist56       92.04             70.38         62.62   56.44   55.93
+mnist49        67.71             51.53         43.40   39.31   38.88
+pneumonia      93.53             71.68         64.02   57.58   57.13
+wdbc           53.39             41.24         33.18   30.17   29.84
+
+means over all circuits
+Hoeffding           115.51
+group_sequential     87.60
+no_surrogate         79.92
+hedged               71.87
+exact                71.27
+
+surrogates of different quality, w1 follows the surrogate alone and w08 hedges with w = 0.8
+           regret_nats  same_label_percent   shots_w1  shots_w08
+surrogate                                                       
+flat3           0.1193            100.0000    97.1408    87.9150
+flipped         2.4970              0.0000  1023.9999    80.0986
+order1          0.0240             97.0226    97.3885    77.8513
+order2          0.0036             99.1666    76.2691    73.8258
+order3          0.0006             99.7474    71.7336    71.9274
+sharp3          0.1897            100.0000   233.4490    85.0573
+shots64         0.0092             98.1631    87.2143    76.2279
+twin            0.0528             95.4958   133.4594    80.6854

@@ -1,0 +1,34 @@
+means against the cap T, un is the share without an answer
+           mix     hedge   refuse  mix_un  hedge_un  refuse_un  refused   mstar
+T                                                                              
+64     21.1927   20.5045  12.4170  0.1464    0.1373     0.1527   0.1314  0.1725
+128    29.0075   27.6663  16.6181  0.1041    0.0940     0.1040   0.0897  0.1192
+256    40.0944   37.5628  22.0958  0.0742    0.0654     0.0724   0.0628  0.0834
+512    55.9845   51.3919  29.6396  0.0535    0.0459     0.0508   0.0442  0.0559
+1024   78.9185   70.8738  40.0978  0.0387    0.0325     0.0357   0.0312  0.0388
+2048  112.2122   98.6771  53.9286  0.0282    0.0234     0.0257   0.0227  0.0267
+4096  161.1263  138.7613  74.7325  0.0208    0.0168     0.0186   0.0162  0.0183
+
+slope of the mean shots against the square root of the cap
+breast measured 3.555, predicted 3.546, with refusal measured 1.843, predicted 1.773
+fashion06 measured 3.846, predicted 4.035, with refusal measured 2.006, predicted 2.018
+kmnist56 measured 1.714, predicted 1.804, with refusal measured 0.907, predicted 0.902
+mnist49 measured 0.950, predicted 1.035, with refusal measured 0.546, predicted 0.517
+pneumonia measured 1.671, predicted 1.708, with refusal measured 0.856, predicted 0.854
+wdbc measured 0.907, predicted 0.927, with refusal measured 0.390, predicted 0.463
+
+policies A without surrogate, B stakes, C stakes and refusal, D stakes, refusal and audit
+lab is the share of inputs with a label
+                 A   A_lab        B   B_lab        C   C_lab        D   D_lab    skip       audit  violated     gs7  gs7_lab   hoeff7
+surrogate                                                                                                                            
+exact      76.7066  0.9615  69.0706  0.9676  38.2748  0.9642  11.4136  0.9656  0.9463  34532.7705    0.0000  84.272   0.9699  110.471
+order2     76.7066  0.9615  70.4014  0.9661  40.1646  0.9598  16.6783  0.9613  0.9279  35247.8515    0.0000  84.272   0.9699  110.471
+shots64    76.7066  0.9615  72.5039  0.9641  49.0597  0.9553  29.5049  0.9572  0.8766  36258.4237    0.0001  84.272   0.9699  110.471
+
+the exact surrogate on each task
+                 A  A_lab        B  B_lab       C  C_lab       D  D_lab   skip      audit  violated      gs7  gs7_lab   hoeff7
+task                                                                                                                          
+fashion06  136.784  0.926  122.957  0.938  63.815  0.931  29.539  0.932  0.880  61414.081       0.0  143.498    0.942  188.611
+kmnist56    62.623  0.970   56.435  0.975  32.550  0.972   6.927  0.974  0.963  28318.989       0.0   70.382    0.976   92.039
+mnist49     43.404  0.981   39.307  0.984  24.504  0.983   2.933  0.984  0.980  19657.538       0.0   51.531    0.985   67.708
+pneumonia   64.015  0.969   57.583  0.974  32.231  0.971   6.255  0.972  0.962  28740.475       0.0   71.678    0.976   93.526

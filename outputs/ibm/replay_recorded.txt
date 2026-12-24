@@ -1,0 +1,29 @@
+378000 inputs, mean shots over the readings that the ideal circuit predicts
+                 none  alone  hedged  first  learned    own
+processor                                                  
+athens          195.3  343.2   213.8  155.5    157.7  154.8
+bogota          419.9  634.9   445.6  391.0    400.2  379.5
+casablanca      384.6  571.0   412.1  353.7    353.8  343.3
+casablanca-bis  279.3  409.4   299.4  246.4    246.3  244.4
+lima            253.6  415.7   273.7  225.3    220.3  216.9
+quito           436.9  645.1   484.9  358.8    355.5  354.7
+santiago        364.9  594.2   398.7  337.7    336.0  312.8
+yorktown        662.8  834.9   698.1  614.3    622.7  609.9
+
+means over all
+none       374.7
+alone      556.1
+hedged     403.3
+first      335.3
+learned    336.6
+own        327.0
+
+wrong labels
+         inputs  wrong  percent
+rule                           
+alone    168000     37    0.022
+first    168000    266    0.158
+hedged   168000    280    0.167
+learned  168000    257    0.153
+none     378000   1233    0.326
+own      168000    279    0.166

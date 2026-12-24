@@ -1,0 +1,10 @@
+pneumonia: margins shrink by eta = 0.892, scatter about the line 0.0053 (0.0051 expected from shot noise), same answer as the ideal circuit on 100% of the inputs
+  no surrogate                  65.8 shots per input,   2 without an answer,  0 wrong
+  ideal surrogate               56.9 shots per input,   2 without an answer,  0 wrong
+  ideal surrogate, hedged       56.7 shots per input,   2 without an answer,  0 wrong
+  learned factor, hedged        56.8 shots per input,   2 without an answer,  0 wrong
+fashion06: margins shrink by eta = 0.896, scatter about the line 0.0072 (0.0061 expected from shot noise), same answer as the ideal circuit on 98% of the inputs
+  no surrogate                 181.7 shots per input,  13 without an answer,  0 wrong
+  ideal surrogate              179.0 shots per input,  13 without an answer,  0 wrong
+  ideal surrogate, hedged      178.3 shots per input,  13 without an answer,  0 wrong
+  learned factor, hedged       181.2 shots per input,  13 without an answer,  0 wrong

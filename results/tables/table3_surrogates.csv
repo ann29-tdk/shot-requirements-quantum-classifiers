@@ -1,0 +1,10 @@
+Surrogate,Regret (nats),Same label (%),"Shots per input, w=1","Shots per input, w=0.8"
+Exact,0,100.0,71.3,71.9
+Three-angle products,0.0006,99.7,71.7,71.9
+Two-angle products,0.0036,99.2,76.3,73.8
+Learned from 64 shots,0.0092,98.2,87.2,76.2
+Single angles,0.024,97.0,97.4,77.9
+Trained on class labels,0.053,95.5,133,80.7
+Underconfident,0.119,100.0,97.1,87.9
+Overconfident,0.190,100.0,233,85.1
+Flipped,2.50,0.0,1024,80.1

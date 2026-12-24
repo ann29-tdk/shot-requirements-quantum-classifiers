@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this code or these results, please cite them with the data below.
+title: "Evaluation of shot requirements for quantum classifiers with classical surrogates: code and results"
+abstract: "Code, printed outputs, result tables and figures of the paper Evaluation of shot requirements for quantum classifiers with classical surrogates. The repository contains the circuit simulator, the training and analysis scripts, the scripts for noise models, recorded shots and runs on IBM processors, the trained parameters and every number behind the tables and figures."
+type: software
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+repository-code: https://github.com/ann29-tdk/shot-requirements-quantum-classifiers
+authors:
+  - family-names: Thakur
+    given-names: Anurag Kumar
+    affiliation: Department of Computer Science and Engineering, Birla Institute of Technology, Mesra, Ranchi, India
+  - family-names: Mehta
+    given-names: Ravishankar
+    affiliation: Department of Computer Science and Engineering, Birla Institute of Technology, Mesra, Ranchi, India
+keywords:
+  - classical surrogate
+  - hybrid quantum-classical classifier
+  - quantum machine learning
+  - sequential testing
+  - shot complexity
+  - testing by betting
